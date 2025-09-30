@@ -1,13 +1,13 @@
 ## App Built on top of this Starter project [IDURAR ERP/CRM](https://github.com/idurar/erp-crm)
 IDURAR is Open Source ERP/CRM (Invoice / Inventory / Accounting / HR) Based on Mern Stack (Node.js / Express.js / MongoDb / React.js ) with Ant Design (AntD) and Redux
-GitHub Repository : [https://github.com/ShahbazShaddy](https://github.com/ShahbazShaddy)
+GitHub Repository : [https://github.com/ShahbazShaddy/mern-admin](https://github.com/ShahbazShaddy/mern-admin)
 <br/>
 
 **⭐️ Demo Open Source Version** : [https://opensource.idurarapp.com](https://opensource.idurarapp.com)
 
 #
 [![
-IDURAR is Open Source ERP/CRM (Invoice / Inventory / Accounting / HR) Based on Mern Stack (Node.js / Express.js / MongoDb / React.js )](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/ja242ld9m9z1c6ia7lu5.png)](https://github.com/ShahbazShaddy)
+IDURAR is Open Source ERP/CRM (Invoice / Inventory / Accounting / HR) Based on Mern Stack (Node.js / Express.js / MongoDb / React.js )](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/ja242ld9m9z1c6ia7lu5.png)](https://github.com/ShahbazShaddy/mern-admin)
 
 
 
